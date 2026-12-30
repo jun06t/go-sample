@@ -1,9 +1,9 @@
 module github.com/jun06t/go-sample/compress
 
-go 1.20
+go 1.22
 
 require (
-	github.com/andybalholm/brotli v1.0.5
+	github.com/andybalholm/brotli v1.2.7
 	github.com/pkg/profile v1.7.0
 )
 
